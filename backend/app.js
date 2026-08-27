@@ -13,7 +13,7 @@ const app = express();
 
 app.use(
   cors({
-    origin: "https://sales-order-management-evm2rtf5a-aryan-ganeshkars-projects.vercel.app",
+    origin: "https://sales-order-management-3pmstczn1-aryan-ganeshkars-projects.vercel.app",
     credentials: true,
   })
 );
